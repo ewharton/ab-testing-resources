@@ -50,6 +50,7 @@ This GitHub is a companion to our blog post ["Recommend Resources for Starting A
 ## Web Apps Tools
 
 * [Sample Size Calculator](https://www.evanmiller.org/ab-testing/chi-squared.html) - Simple, frequentist approach for conversation rates.
+* [Trial-to-Paid Conversion Sample Size Calculator](https://trial-to-paid-conversion-sample-size-calculator.vercel.app/) - SaaS-focused sample size and readout planner for trial-to-paid conversion experiments; browser-only with Markdown/CSV exports.
 * [Bookings.com power calculator](https://bookingcom.github.io/powercalculator/) - Plan sample sizes with more advanced features. 
 * [Chi Squared Test](https://www.evanmiller.org/ab-testing/chi-squared.html) - Simple, frequentist analysis for conversion rate differences.
 * [So You Think You Can Test](https://www.lukasvermeer.nl/confidence/) - Simulation game to test and develop your experiment analysis skills.
