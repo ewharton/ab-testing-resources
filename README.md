@@ -54,6 +54,8 @@ This GitHub is a companion to our blog post ["Recommend Resources for Starting A
 * [Chi Squared Test](https://www.evanmiller.org/ab-testing/chi-squared.html) - Simple, frequentist analysis for conversion rate differences.
 * [So You Think You Can Test](https://www.lukasvermeer.nl/confidence/) - Simulation game to test and develop your experiment analysis skills.
 * [Test and Roll](https://testandroll.shinyapps.io/testandroll/) - Sample size planning with the Test and Roll framework (advanced).
+* [A/B Test Sample Size Calculator](https://segmently.us/tools/ab-test-sample-size-calculator) - Visitors per variant and estimated test duration in days, with a Bonferroni correction for multiple variants.
+* [A/B Test Significance Calculator](https://segmently.us/tools/ab-test-significance-calculator) - Two-proportion z-test with p-value, confidence interval and an automatic sample ratio mismatch (SRM) check.
 * [GoodUI](https://goodui.org/) - Repository of winning UIs from A/B tests. YMMV.
 
 
